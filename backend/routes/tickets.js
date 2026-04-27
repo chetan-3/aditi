@@ -23,6 +23,11 @@ router.post('/purchase', auth, async (req, res) => {
         const { eventId, quantity } = req.body;
         console.log('eventId:', eventId, 'quantity:', quantity, 'user:', req.user);
 
+        // Restrict max tickets per purchase
+        if (quantity > 10) {
+            return res.status(400).json({ message: 'You can only book up to 10 tickets at a time.' });
+        }
+
         // Find event
         const event = await Event.findById(eventId);
         if (!event) {

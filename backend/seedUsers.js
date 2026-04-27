@@ -28,6 +28,12 @@ const seedUsers = async () => {
                 email: 'preetihabib06@gmail.com',
                 password: '9035816279PpP',
                 isVerified: true
+            }, 
+             {
+                name: 'chetan pawar',
+                email: 'chetanpujari003@gmail.com',
+                password: 'user_123',
+                isVerified: true
             }
            
         ];

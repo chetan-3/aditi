@@ -29,6 +29,10 @@ const userSchema = new mongoose.Schema({
         type: Boolean,
         default: false
     },
+    otp: {
+        code: String,
+        expiresAt: Date
+    },
     verificationToken: String,
     resetPasswordToken: String,
     resetPasswordExpires: Date
